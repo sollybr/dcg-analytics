@@ -1,7 +1,10 @@
 allowBuilds:
   esbuild: true
 overrides:
-  minimatch@<11.0.1: ^11.0.1
+  "eslint>cross-spawn": "^7.1.0"
+  "eslint-plugin-react>minimatch": "^11.0.8"
+  "javascript-obfuscator>minimatch": "^11.0.8"
+  cross-spawn: "7.1.0"
   zod@<4.6.6: ^4.6.6
 packages:
   - '.'
